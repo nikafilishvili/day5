@@ -1,0 +1,119 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background: #f0f4ff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container {
+    display: flex;
+    background-color: white;
+    border-radius: 20px;
+    max-width: 800px;
+    width: 100%;
+}
+
+.result-box {
+    background: linear-gradient(to bottom, #6a5cf7, #7d7fff);
+    color: white;
+    padding: 40px;
+    text-align: center;
+    width: 50%;
+    border-radius: 20px;
+}
+
+.result-box h3 {
+    margin-bottom: 20px;
+    font-weight: 500;
+}
+
+.score-sircle {
+    background: linear-gradient(to bottom, #4c34ff, #6d65ff);
+    border-radius: 50%;
+    width: 150px;
+    height: 150px;
+    margin: 0 auto 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.score {
+    font-size: 48px;
+    font-weight: bold;
+}
+
+.of {
+    opacity: 0.8;
+    font-size: 14px;
+}
+
+.result-box h2 {
+    margin: 10px 0;
+}
+
+.desc {
+    font-size: 14px;
+    opacity: 0.9;
+    margin-top: 10px;
+}
+
+.summary-box {
+    padding: 40px;
+    width: 50%;
+}
+
+.summary-box h3 {
+    margin-bottom: 20px;
+    font-weight: 600;
+}
+
+.item {
+    display: flex;
+    justify-content: space-between;
+    padding: 12px;
+    border-radius: 10px;
+    margin-bottom: 12px;
+    font-weight: 500;
+}
+
+.reaction {
+    background-color: mistyrose;
+    color: crimson;
+}
+
+.memory {
+    background-color: cornsilk;
+    color: goldenrod;
+}
+
+.verbal {
+    background-color: honeydew;
+    color: mediumseagreen;
+}
+
+.visual {
+    background-color: lavender;
+    color: royalblue;
+}
+
+.continue-btn {
+    margin-top: 20px;
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 25px;
+    background-color: #2e2e40;
+    color: white;
+    font-size: 16px;
+
+}
